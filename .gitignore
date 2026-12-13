@@ -1,0 +1,40 @@
+
+# PYTHON
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# VIRTUAL ENVIRONMENTS
+.venv/
+venv/
+env/
+
+# ENVIRONMENT VARIABLES AND SECRETS
+.env
+.env.*
+!.env.example
+
+# REACT AND NODE
+node_modules/
+dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# DATASETS
+data/raw/
+data/processed/
+
+# EDITOR AND OPERATING SYSTEM
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LOG FILES
+*.log

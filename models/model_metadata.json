@@ -1,0 +1,58 @@
+{
+    "project": "Rheumatoid Arthritis Prediction",
+    "model": "MLPClassifier",
+    "architecture": [
+        6,
+        9,
+        4,
+        1
+    ],
+    "features": [
+        "Age",
+        "Gender",
+        "ESR",
+        "CRP",
+        "RF",
+        "Anti-CCP"
+    ],
+    "gender_mapping": {
+        "Female": 0,
+        "Male": 1
+    },
+    "classification_threshold": 0.5,
+    "random_state": 42,
+    "cross_validation": {
+        "accuracy": {
+            "mean": 0.9137362769639168,
+            "std": 0.005365814251913457
+        },
+        "balanced_accuracy": {
+            "mean": 0.9042428851090983,
+            "std": 0.003937657702802568
+        },
+        "precision": {
+            "mean": 0.7789668990442182,
+            "std": 0.0191900042148056
+        },
+        "recall": {
+            "mean": 0.8862936186620397,
+            "std": 0.01141445789606176
+        },
+        "f1": {
+            "mean": 0.8289263499596293,
+            "std": 0.008246490965579186
+        },
+        "roc_auc": {
+            "mean": 0.9665400105082107,
+            "std": 0.002669005315192863
+        }
+    },
+    "test_metrics": {
+        "accuracy": 0.9122879602813405,
+        "balanced_accuracy": 0.9001557765556283,
+        "precision": 0.778816199376947,
+        "recall": 0.8771929824561403,
+        "f1_score": 0.8250825082508251,
+        "roc_auc": 0.9627893502027944
+    }
+}

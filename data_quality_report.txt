@@ -1,0 +1,68 @@
+
+=======================================================
+RA CLASS DISTRIBUTION
+=======================================================
+RA_Group
+Non-RA    9237
+RA        2848
+Name: count, dtype: int64
+
+Percentage distribution:
+RA_Group
+Non-RA    76.43
+RA        23.57
+Name: proportion, dtype: float64
+
+=======================================================
+MISSING VALUES IN SELECTED FEATURES
+=======================================================
+          Missing Count  Missing Percentage
+Age                   0                 0.0
+Gender                0                 0.0
+ESR                1088                 9.0
+CRP                2417                20.0
+RF                 1329                11.0
+Anti-CCP           3263                27.0
+
+=======================================================
+COMPLETE CASE ANALYSIS
+=======================================================
+Total records: 12085
+Complete records: 5755
+Records with missing values: 6330
+
+Complete records by class:
+           sum  count
+RA_Group             
+Non-RA    4402   9237
+RA        1353   2848
+
+=======================================================
+MISSINGNESS BY RA GROUP (%)
+=======================================================
+          Age  Gender   ESR    CRP     RF  Anti-CCP
+RA_Group                                           
+Non-RA    0.0     0.0  9.06  19.90  11.11     26.59
+RA        0.0     0.0  8.81  20.33  10.64     28.34
+
+=======================================================
+GENDER DISTRIBUTION
+=======================================================
+RA_Group  Non-RA    RA    All
+Gender                       
+Female      4538  1396   5934
+Male        4699  1452   6151
+All         9237  2848  12085
+
+=======================================================
+NUMERICAL FEATURES BY RA GROUP
+=======================================================
+           Age                 ESR                 CRP                  RF               Anti-CCP              
+         count   mean median count   mean median count   mean median count   mean median    count   mean median
+RA_Group                                                                                                       
+Non-RA    9237  50.03   50.0  8400  20.85   18.0  7399  11.09    2.9  8211  16.37   14.7     6781  16.27   14.6
+RA        2848  49.51   49.5  2597  35.09   35.0  2269  20.62   20.6  2545  30.37   30.5     2041  30.58   30.5
+
+=======================================================
+DATA QUALITY ANALYSIS COMPLETED
+=======================================================

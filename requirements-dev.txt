@@ -1,0 +1,5 @@
+
+# Automated testing
+pytest==9.2.0
+httpx==0.29.0
+pytest-cov

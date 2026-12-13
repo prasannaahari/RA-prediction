@@ -1,0 +1,133 @@
+=======================================================
+RA DATASET INSPECTION
+=======================================================
+
+Dataset: Rheumatic and Autoimmune Disease Dataset.xlsx
+
+1. DATASET DIMENSIONS
+-----------------------------------
+Total records: 12085
+Total columns: 15
+
+2. COLUMN NAMES
+-----------------------------------
+Age
+Gender
+ESR
+CRP
+RF
+Anti-CCP
+HLA-B27
+ANA
+Anti-Ro
+Anti-La
+Anti-dsDNA
+Anti-Sm
+C3
+C4
+Disease
+
+3. DATA TYPES AND MISSING VALUES
+-----------------------------------
+           Data Type  Missing Values  Missing Percentage
+Age            int64               0                 0.0
+Gender           str               0                 0.0
+ESR          float64            1088                 9.0
+CRP          float64            2417                20.0
+RF           float64            1329                11.0
+Anti-CCP     float64            3263                27.0
+HLA-B27          str            1934                16.0
+ANA              str            3746                31.0
+Anti-Ro          str            2900                24.0
+Anti-La          str            3021                25.0
+Anti-dsDNA       str            4713                39.0
+Anti-Sm          str            5197                43.0
+C3           float64            1692                14.0
+C4           float64            2054                17.0
+Disease          str               0                 0.0
+
+4. DUPLICATE RECORDS
+-----------------------------------
+Total duplicates: 0
+
+5. TARGET DISTRIBUTION
+-----------------------------------
+Target column: Disease
+Disease
+Rheumatoid Arthritis            2848
+Ankylosing Spondylitis          2127
+Sjögren's Syndrome              1852
+Psoriatic Arthritis             1783
+Normal                          1604
+Systemic Lupus Erythematosus    1355
+Reactive Arthritis               516
+Name: count, dtype: int64
+
+6. NUMERICAL FEATURE SUMMARY
+-----------------------------------
+           min    max    mean    std
+Age       20.0   80.0   49.91  17.65
+ESR        0.0   49.0   24.21  14.37
+CRP        0.1   30.0   13.33  10.39
+RF         0.0   40.0   19.69  11.52
+Anti-CCP   0.0   40.0   19.58  11.60
+C3        50.0  205.0  131.91  36.43
+C4         5.0   74.0   38.18  20.05
+
+7. CATEGORICAL FEATURE VALUES
+-----------------------------------
+
+Gender:
+Gender
+Male      6151
+Female    5934
+
+HLA-B27:
+HLA-B27
+Positive    6231
+Negative    3920
+NaN         1934
+
+ANA:
+ANA
+Positive    5248
+NaN         3746
+Negative    3091
+
+Anti-Ro:
+Anti-Ro
+Positive    5292
+Negative    3893
+NaN         2900
+
+Anti-La:
+Anti-La
+Positive    5305
+Negative    3759
+NaN         3021
+
+Anti-dsDNA:
+Anti-dsDNA
+NaN         4713
+Positive    4077
+Negative    3295
+
+Anti-Sm:
+Anti-Sm
+NaN         5197
+Positive    3759
+Negative    3129
+
+Disease:
+Disease
+Rheumatoid Arthritis            2848
+Ankylosing Spondylitis          2127
+Sjögren's Syndrome              1852
+Psoriatic Arthritis             1783
+Normal                          1604
+Systemic Lupus Erythematosus    1355
+Reactive Arthritis               516
+
+=======================================================
+DATASET INSPECTION COMPLETED
+=======================================================
